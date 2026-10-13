@@ -1,0 +1,11 @@
+# Versions used for the experiments of the paper (Python 3.14)
+torch==2.9.0
+torch_geometric==2.7.0
+numpy==2.4.1
+pandas==2.3.3
+scipy==1.17.1
+matplotlib==3.10.8
+tqdm==4.67.1
+jupyter
+# only for solve_gurobi.py and solve_gurobi_gspp.py (requires a Gurobi license)
+gurobipy==13.0.1

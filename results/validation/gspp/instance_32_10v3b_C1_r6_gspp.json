@@ -1,0 +1,79 @@
+{
+  "instance_file": "../prueba-validacion-ampliada/instances/instance_32_10v3b_C1_r6.txt",
+  "instance_name": "instance_32_10v3b_C1_r6.txt",
+  "formulation": "GSPP",
+  "status": "OPTIMAL",
+  "optimal": true,
+  "elapsed_sec": 1.6173760890960693,
+  "build_sec": 0.06785988807678223,
+  "num_vessels": 10,
+  "num_berths": 3,
+  "num_columns": 10392,
+  "num_rows": 2422,
+  "nnz": 1023925,
+  "heuristic_ub": 3698.0,
+  "heuristic_ub_rule": "WTSP",
+  "lower_bound": 1889.0,
+  "objective_offset": 0,
+  "objective": 2688.0,
+  "best_bound": 2688.0,
+  "mip_gap": 0.0,
+  "waiting": 793.0,
+  "handling": 1895.0,
+  "score": 268.8,
+  "gurobi_value": "[(793.0, 1895.0), 268.8]",
+  "feasible": true,
+  "violations": [],
+  "schedule": [
+    {
+      "vessel": 0,
+      "berth": 1,
+      "start": 0
+    },
+    {
+      "vessel": 1,
+      "berth": 1,
+      "start": 95
+    },
+    {
+      "vessel": 2,
+      "berth": 0,
+      "start": 11
+    },
+    {
+      "vessel": 3,
+      "berth": 0,
+      "start": 79
+    },
+    {
+      "vessel": 4,
+      "berth": 2,
+      "start": 51
+    },
+    {
+      "vessel": 5,
+      "berth": 1,
+      "start": 110
+    },
+    {
+      "vessel": 6,
+      "berth": 1,
+      "start": 59
+    },
+    {
+      "vessel": 7,
+      "berth": 0,
+      "start": 60
+    },
+    {
+      "vessel": 8,
+      "berth": 1,
+      "start": 83
+    },
+    {
+      "vessel": 9,
+      "berth": 2,
+      "start": 86
+    }
+  ]
+}

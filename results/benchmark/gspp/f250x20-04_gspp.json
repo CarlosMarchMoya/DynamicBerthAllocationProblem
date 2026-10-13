@@ -1,0 +1,1279 @@
+{
+  "instance_file": "DBAP/f250x20-04.txt",
+  "instance_name": "f250x20-04.txt",
+  "formulation": "GSPP",
+  "status": "OPTIMAL",
+  "optimal": true,
+  "elapsed_sec": 1212.057695865631,
+  "build_sec": 5.289153099060059,
+  "num_vessels": 250,
+  "num_berths": 20,
+  "num_columns": 2441861,
+  "num_rows": 12030,
+  "nnz": 86754073,
+  "heuristic_ub": 16709.0,
+  "heuristic_ub_rule": "SPT",
+  "lower_bound": 5380.0,
+  "objective_offset": 190,
+  "objective": 16423.0,
+  "best_bound": 16423.0,
+  "mip_gap": 0.0,
+  "waiting": 11233.0,
+  "handling": 5190.0,
+  "score": 65.692,
+  "gurobi_value": "[(11233.0, 5190.0), 65.692]",
+  "feasible": true,
+  "violations": [],
+  "schedule": [
+    {
+      "vessel": 47,
+      "berth": 3,
+      "start": 11
+    },
+    {
+      "vessel": 53,
+      "berth": 12,
+      "start": 29
+    },
+    {
+      "vessel": 65,
+      "berth": 0,
+      "start": 11
+    },
+    {
+      "vessel": 66,
+      "berth": 4,
+      "start": 11
+    },
+    {
+      "vessel": 73,
+      "berth": 2,
+      "start": 11
+    },
+    {
+      "vessel": 127,
+      "berth": 8,
+      "start": 11
+    },
+    {
+      "vessel": 129,
+      "berth": 6,
+      "start": 51
+    },
+    {
+      "vessel": 144,
+      "berth": 13,
+      "start": 11
+    },
+    {
+      "vessel": 212,
+      "berth": 12,
+      "start": 11
+    },
+    {
+      "vessel": 235,
+      "berth": 10,
+      "start": 11
+    },
+    {
+      "vessel": 241,
+      "berth": 7,
+      "start": 11
+    },
+    {
+      "vessel": 26,
+      "berth": 14,
+      "start": 11
+    },
+    {
+      "vessel": 56,
+      "berth": 0,
+      "start": 223
+    },
+    {
+      "vessel": 64,
+      "berth": 18,
+      "start": 11
+    },
+    {
+      "vessel": 85,
+      "berth": 1,
+      "start": 11
+    },
+    {
+      "vessel": 101,
+      "berth": 11,
+      "start": 165
+    },
+    {
+      "vessel": 117,
+      "berth": 19,
+      "start": 11
+    },
+    {
+      "vessel": 142,
+      "berth": 1,
+      "start": 61
+    },
+    {
+      "vessel": 185,
+      "berth": 6,
+      "start": 11
+    },
+    {
+      "vessel": 19,
+      "berth": 15,
+      "start": 237
+    },
+    {
+      "vessel": 43,
+      "berth": 16,
+      "start": 11
+    },
+    {
+      "vessel": 175,
+      "berth": 12,
+      "start": 49
+    },
+    {
+      "vessel": 234,
+      "berth": 5,
+      "start": 11
+    },
+    {
+      "vessel": 2,
+      "berth": 17,
+      "start": 11
+    },
+    {
+      "vessel": 34,
+      "berth": 8,
+      "start": 163
+    },
+    {
+      "vessel": 150,
+      "berth": 9,
+      "start": 11
+    },
+    {
+      "vessel": 167,
+      "berth": 6,
+      "start": 155
+    },
+    {
+      "vessel": 176,
+      "berth": 11,
+      "start": 11
+    },
+    {
+      "vessel": 196,
+      "berth": 15,
+      "start": 11
+    },
+    {
+      "vessel": 222,
+      "berth": 16,
+      "start": 155
+    },
+    {
+      "vessel": 7,
+      "berth": 8,
+      "start": 27
+    },
+    {
+      "vessel": 60,
+      "berth": 12,
+      "start": 177
+    },
+    {
+      "vessel": 72,
+      "berth": 4,
+      "start": 23
+    },
+    {
+      "vessel": 81,
+      "berth": 11,
+      "start": 27
+    },
+    {
+      "vessel": 140,
+      "berth": 5,
+      "start": 129
+    },
+    {
+      "vessel": 158,
+      "berth": 9,
+      "start": 29
+    },
+    {
+      "vessel": 197,
+      "berth": 5,
+      "start": 21
+    },
+    {
+      "vessel": 22,
+      "berth": 17,
+      "start": 197
+    },
+    {
+      "vessel": 36,
+      "berth": 15,
+      "start": 37
+    },
+    {
+      "vessel": 54,
+      "berth": 17,
+      "start": 41
+    },
+    {
+      "vessel": 89,
+      "berth": 10,
+      "start": 243
+    },
+    {
+      "vessel": 92,
+      "berth": 13,
+      "start": 231
+    },
+    {
+      "vessel": 231,
+      "berth": 14,
+      "start": 29
+    },
+    {
+      "vessel": 232,
+      "berth": 4,
+      "start": 55
+    },
+    {
+      "vessel": 11,
+      "berth": 1,
+      "start": 29
+    },
+    {
+      "vessel": 23,
+      "berth": 16,
+      "start": 37
+    },
+    {
+      "vessel": 25,
+      "berth": 4,
+      "start": 37
+    },
+    {
+      "vessel": 32,
+      "berth": 8,
+      "start": 37
+    },
+    {
+      "vessel": 38,
+      "berth": 9,
+      "start": 181
+    },
+    {
+      "vessel": 45,
+      "berth": 15,
+      "start": 27
+    },
+    {
+      "vessel": 86,
+      "berth": 19,
+      "start": 201
+    },
+    {
+      "vessel": 93,
+      "berth": 16,
+      "start": 21
+    },
+    {
+      "vessel": 94,
+      "berth": 7,
+      "start": 29
+    },
+    {
+      "vessel": 96,
+      "berth": 10,
+      "start": 49
+    },
+    {
+      "vessel": 107,
+      "berth": 10,
+      "start": 31
+    },
+    {
+      "vessel": 121,
+      "berth": 17,
+      "start": 125
+    },
+    {
+      "vessel": 123,
+      "berth": 4,
+      "start": 221
+    },
+    {
+      "vessel": 145,
+      "berth": 2,
+      "start": 21
+    },
+    {
+      "vessel": 151,
+      "berth": 17,
+      "start": 27
+    },
+    {
+      "vessel": 155,
+      "berth": 2,
+      "start": 151
+    },
+    {
+      "vessel": 165,
+      "berth": 11,
+      "start": 107
+    },
+    {
+      "vessel": 182,
+      "berth": 6,
+      "start": 21
+    },
+    {
+      "vessel": 206,
+      "berth": 1,
+      "start": 149
+    },
+    {
+      "vessel": 208,
+      "berth": 19,
+      "start": 51
+    },
+    {
+      "vessel": 229,
+      "berth": 19,
+      "start": 35
+    },
+    {
+      "vessel": 233,
+      "berth": 5,
+      "start": 33
+    },
+    {
+      "vessel": 239,
+      "berth": 6,
+      "start": 177
+    },
+    {
+      "vessel": 58,
+      "berth": 7,
+      "start": 45
+    },
+    {
+      "vessel": 80,
+      "berth": 5,
+      "start": 225
+    },
+    {
+      "vessel": 82,
+      "berth": 18,
+      "start": 43
+    },
+    {
+      "vessel": 103,
+      "berth": 14,
+      "start": 155
+    },
+    {
+      "vessel": 106,
+      "berth": 4,
+      "start": 193
+    },
+    {
+      "vessel": 147,
+      "berth": 6,
+      "start": 33
+    },
+    {
+      "vessel": 172,
+      "berth": 2,
+      "start": 37
+    },
+    {
+      "vessel": 195,
+      "berth": 19,
+      "start": 25
+    },
+    {
+      "vessel": 236,
+      "berth": 18,
+      "start": 147
+    },
+    {
+      "vessel": 247,
+      "berth": 11,
+      "start": 43
+    },
+    {
+      "vessel": 5,
+      "berth": 17,
+      "start": 233
+    },
+    {
+      "vessel": 98,
+      "berth": 2,
+      "start": 111
+    },
+    {
+      "vessel": 110,
+      "berth": 8,
+      "start": 55
+    },
+    {
+      "vessel": 135,
+      "berth": 1,
+      "start": 43
+    },
+    {
+      "vessel": 141,
+      "berth": 18,
+      "start": 29
+    },
+    {
+      "vessel": 191,
+      "berth": 3,
+      "start": 27
+    },
+    {
+      "vessel": 205,
+      "berth": 13,
+      "start": 27
+    },
+    {
+      "vessel": 219,
+      "berth": 0,
+      "start": 29
+    },
+    {
+      "vessel": 55,
+      "berth": 3,
+      "start": 37
+    },
+    {
+      "vessel": 79,
+      "berth": 15,
+      "start": 137
+    },
+    {
+      "vessel": 84,
+      "berth": 0,
+      "start": 45
+    },
+    {
+      "vessel": 156,
+      "berth": 9,
+      "start": 45
+    },
+    {
+      "vessel": 163,
+      "berth": 0,
+      "start": 149
+    },
+    {
+      "vessel": 166,
+      "berth": 13,
+      "start": 179
+    },
+    {
+      "vessel": 190,
+      "berth": 8,
+      "start": 235
+    },
+    {
+      "vessel": 214,
+      "berth": 3,
+      "start": 53
+    },
+    {
+      "vessel": 31,
+      "berth": 2,
+      "start": 199
+    },
+    {
+      "vessel": 105,
+      "berth": 14,
+      "start": 45
+    },
+    {
+      "vessel": 171,
+      "berth": 13,
+      "start": 205
+    },
+    {
+      "vessel": 188,
+      "berth": 13,
+      "start": 43
+    },
+    {
+      "vessel": 27,
+      "berth": 10,
+      "start": 161
+    },
+    {
+      "vessel": 68,
+      "berth": 2,
+      "start": 53
+    },
+    {
+      "vessel": 131,
+      "berth": 8,
+      "start": 141
+    },
+    {
+      "vessel": 157,
+      "berth": 15,
+      "start": 53
+    },
+    {
+      "vessel": 224,
+      "berth": 16,
+      "start": 53
+    },
+    {
+      "vessel": 243,
+      "berth": 5,
+      "start": 51
+    },
+    {
+      "vessel": 13,
+      "berth": 18,
+      "start": 105
+    },
+    {
+      "vessel": 21,
+      "berth": 9,
+      "start": 231
+    },
+    {
+      "vessel": 124,
+      "berth": 17,
+      "start": 61
+    },
+    {
+      "vessel": 149,
+      "berth": 5,
+      "start": 197
+    },
+    {
+      "vessel": 173,
+      "berth": 14,
+      "start": 63
+    },
+    {
+      "vessel": 183,
+      "berth": 9,
+      "start": 59
+    },
+    {
+      "vessel": 194,
+      "berth": 5,
+      "start": 63
+    },
+    {
+      "vessel": 199,
+      "berth": 13,
+      "start": 59
+    },
+    {
+      "vessel": 202,
+      "berth": 14,
+      "start": 201
+    },
+    {
+      "vessel": 203,
+      "berth": 18,
+      "start": 59
+    },
+    {
+      "vessel": 204,
+      "berth": 5,
+      "start": 173
+    },
+    {
+      "vessel": 207,
+      "berth": 6,
+      "start": 201
+    },
+    {
+      "vessel": 228,
+      "berth": 11,
+      "start": 61
+    },
+    {
+      "vessel": 18,
+      "berth": 1,
+      "start": 197
+    },
+    {
+      "vessel": 69,
+      "berth": 18,
+      "start": 195
+    },
+    {
+      "vessel": 70,
+      "berth": 7,
+      "start": 65
+    },
+    {
+      "vessel": 193,
+      "berth": 0,
+      "start": 65
+    },
+    {
+      "vessel": 216,
+      "berth": 16,
+      "start": 203
+    },
+    {
+      "vessel": 67,
+      "berth": 6,
+      "start": 71
+    },
+    {
+      "vessel": 76,
+      "berth": 12,
+      "start": 229
+    },
+    {
+      "vessel": 77,
+      "berth": 15,
+      "start": 71
+    },
+    {
+      "vessel": 115,
+      "berth": 16,
+      "start": 89
+    },
+    {
+      "vessel": 125,
+      "berth": 19,
+      "start": 71
+    },
+    {
+      "vessel": 159,
+      "berth": 12,
+      "start": 201
+    },
+    {
+      "vessel": 168,
+      "berth": 12,
+      "start": 71
+    },
+    {
+      "vessel": 201,
+      "berth": 18,
+      "start": 71
+    },
+    {
+      "vessel": 4,
+      "berth": 13,
+      "start": 157
+    },
+    {
+      "vessel": 16,
+      "berth": 16,
+      "start": 71
+    },
+    {
+      "vessel": 17,
+      "berth": 10,
+      "start": 71
+    },
+    {
+      "vessel": 33,
+      "berth": 14,
+      "start": 227
+    },
+    {
+      "vessel": 57,
+      "berth": 19,
+      "start": 177
+    },
+    {
+      "vessel": 213,
+      "berth": 2,
+      "start": 71
+    },
+    {
+      "vessel": 139,
+      "berth": 14,
+      "start": 75
+    },
+    {
+      "vessel": 154,
+      "berth": 8,
+      "start": 75
+    },
+    {
+      "vessel": 187,
+      "berth": 3,
+      "start": 75
+    },
+    {
+      "vessel": 189,
+      "berth": 14,
+      "start": 177
+    },
+    {
+      "vessel": 198,
+      "berth": 9,
+      "start": 75
+    },
+    {
+      "vessel": 242,
+      "berth": 13,
+      "start": 87
+    },
+    {
+      "vessel": 6,
+      "berth": 6,
+      "start": 229
+    },
+    {
+      "vessel": 15,
+      "berth": 4,
+      "start": 89
+    },
+    {
+      "vessel": 20,
+      "berth": 17,
+      "start": 79
+    },
+    {
+      "vessel": 29,
+      "berth": 14,
+      "start": 93
+    },
+    {
+      "vessel": 49,
+      "berth": 4,
+      "start": 77
+    },
+    {
+      "vessel": 62,
+      "berth": 3,
+      "start": 151
+    },
+    {
+      "vessel": 71,
+      "berth": 5,
+      "start": 91
+    },
+    {
+      "vessel": 108,
+      "berth": 2,
+      "start": 227
+    },
+    {
+      "vessel": 113,
+      "berth": 19,
+      "start": 155
+    },
+    {
+      "vessel": 220,
+      "berth": 13,
+      "start": 77
+    },
+    {
+      "vessel": 0,
+      "berth": 1,
+      "start": 81
+    },
+    {
+      "vessel": 14,
+      "berth": 11,
+      "start": 81
+    },
+    {
+      "vessel": 61,
+      "berth": 10,
+      "start": 89
+    },
+    {
+      "vessel": 104,
+      "berth": 0,
+      "start": 197
+    },
+    {
+      "vessel": 180,
+      "berth": 18,
+      "start": 221
+    },
+    {
+      "vessel": 184,
+      "berth": 0,
+      "start": 83
+    },
+    {
+      "vessel": 226,
+      "berth": 2,
+      "start": 175
+    },
+    {
+      "vessel": 111,
+      "berth": 8,
+      "start": 91
+    },
+    {
+      "vessel": 132,
+      "berth": 17,
+      "start": 171
+    },
+    {
+      "vessel": 133,
+      "berth": 11,
+      "start": 219
+    },
+    {
+      "vessel": 240,
+      "berth": 6,
+      "start": 89
+    },
+    {
+      "vessel": 246,
+      "berth": 5,
+      "start": 81
+    },
+    {
+      "vessel": 88,
+      "berth": 18,
+      "start": 87
+    },
+    {
+      "vessel": 128,
+      "berth": 3,
+      "start": 87
+    },
+    {
+      "vessel": 215,
+      "berth": 12,
+      "start": 87
+    },
+    {
+      "vessel": 225,
+      "berth": 7,
+      "start": 85
+    },
+    {
+      "vessel": 237,
+      "berth": 19,
+      "start": 89
+    },
+    {
+      "vessel": 249,
+      "berth": 15,
+      "start": 89
+    },
+    {
+      "vessel": 12,
+      "berth": 9,
+      "start": 93
+    },
+    {
+      "vessel": 41,
+      "berth": 7,
+      "start": 221
+    },
+    {
+      "vessel": 112,
+      "berth": 2,
+      "start": 91
+    },
+    {
+      "vessel": 9,
+      "berth": 0,
+      "start": 97
+    },
+    {
+      "vessel": 46,
+      "berth": 4,
+      "start": 107
+    },
+    {
+      "vessel": 119,
+      "berth": 17,
+      "start": 95
+    },
+    {
+      "vessel": 143,
+      "berth": 1,
+      "start": 95
+    },
+    {
+      "vessel": 178,
+      "berth": 11,
+      "start": 97
+    },
+    {
+      "vessel": 244,
+      "berth": 3,
+      "start": 225
+    },
+    {
+      "vessel": 1,
+      "berth": 15,
+      "start": 159
+    },
+    {
+      "vessel": 59,
+      "berth": 12,
+      "start": 105
+    },
+    {
+      "vessel": 83,
+      "berth": 3,
+      "start": 173
+    },
+    {
+      "vessel": 114,
+      "berth": 10,
+      "start": 107
+    },
+    {
+      "vessel": 118,
+      "berth": 7,
+      "start": 101
+    },
+    {
+      "vessel": 146,
+      "berth": 13,
+      "start": 105
+    },
+    {
+      "vessel": 161,
+      "berth": 3,
+      "start": 199
+    },
+    {
+      "vessel": 164,
+      "berth": 7,
+      "start": 147
+    },
+    {
+      "vessel": 170,
+      "berth": 4,
+      "start": 147
+    },
+    {
+      "vessel": 210,
+      "berth": 8,
+      "start": 107
+    },
+    {
+      "vessel": 217,
+      "berth": 16,
+      "start": 109
+    },
+    {
+      "vessel": 28,
+      "berth": 3,
+      "start": 107
+    },
+    {
+      "vessel": 39,
+      "berth": 11,
+      "start": 191
+    },
+    {
+      "vessel": 97,
+      "berth": 1,
+      "start": 171
+    },
+    {
+      "vessel": 136,
+      "berth": 19,
+      "start": 107
+    },
+    {
+      "vessel": 148,
+      "berth": 14,
+      "start": 111
+    },
+    {
+      "vessel": 160,
+      "berth": 6,
+      "start": 107
+    },
+    {
+      "vessel": 181,
+      "berth": 17,
+      "start": 107
+    },
+    {
+      "vessel": 209,
+      "berth": 9,
+      "start": 109
+    },
+    {
+      "vessel": 223,
+      "berth": 15,
+      "start": 107
+    },
+    {
+      "vessel": 30,
+      "berth": 10,
+      "start": 139
+    },
+    {
+      "vessel": 37,
+      "berth": 17,
+      "start": 147
+    },
+    {
+      "vessel": 50,
+      "berth": 0,
+      "start": 113
+    },
+    {
+      "vessel": 90,
+      "berth": 5,
+      "start": 109
+    },
+    {
+      "vessel": 95,
+      "berth": 8,
+      "start": 185
+    },
+    {
+      "vessel": 99,
+      "berth": 1,
+      "start": 113
+    },
+    {
+      "vessel": 248,
+      "berth": 4,
+      "start": 169
+    },
+    {
+      "vessel": 74,
+      "berth": 7,
+      "start": 117
+    },
+    {
+      "vessel": 75,
+      "berth": 19,
+      "start": 119
+    },
+    {
+      "vessel": 153,
+      "berth": 15,
+      "start": 119
+    },
+    {
+      "vessel": 218,
+      "berth": 1,
+      "start": 223
+    },
+    {
+      "vessel": 10,
+      "berth": 15,
+      "start": 209
+    },
+    {
+      "vessel": 48,
+      "berth": 8,
+      "start": 209
+    },
+    {
+      "vessel": 52,
+      "berth": 2,
+      "start": 133
+    },
+    {
+      "vessel": 91,
+      "berth": 7,
+      "start": 171
+    },
+    {
+      "vessel": 130,
+      "berth": 13,
+      "start": 123
+    },
+    {
+      "vessel": 138,
+      "berth": 6,
+      "start": 123
+    },
+    {
+      "vessel": 152,
+      "berth": 3,
+      "start": 123
+    },
+    {
+      "vessel": 186,
+      "berth": 1,
+      "start": 129
+    },
+    {
+      "vessel": 192,
+      "berth": 14,
+      "start": 123
+    },
+    {
+      "vessel": 200,
+      "berth": 12,
+      "start": 123
+    },
+    {
+      "vessel": 211,
+      "berth": 5,
+      "start": 151
+    },
+    {
+      "vessel": 230,
+      "berth": 11,
+      "start": 143
+    },
+    {
+      "vessel": 245,
+      "berth": 18,
+      "start": 127
+    },
+    {
+      "vessel": 35,
+      "berth": 13,
+      "start": 139
+    },
+    {
+      "vessel": 40,
+      "berth": 10,
+      "start": 127
+    },
+    {
+      "vessel": 42,
+      "berth": 9,
+      "start": 205
+    },
+    {
+      "vessel": 44,
+      "berth": 7,
+      "start": 195
+    },
+    {
+      "vessel": 63,
+      "berth": 9,
+      "start": 127
+    },
+    {
+      "vessel": 87,
+      "berth": 16,
+      "start": 127
+    },
+    {
+      "vessel": 100,
+      "berth": 15,
+      "start": 183
+    },
+    {
+      "vessel": 109,
+      "berth": 8,
+      "start": 127
+    },
+    {
+      "vessel": 116,
+      "berth": 12,
+      "start": 155
+    },
+    {
+      "vessel": 134,
+      "berth": 3,
+      "start": 135
+    },
+    {
+      "vessel": 137,
+      "berth": 16,
+      "start": 239
+    },
+    {
+      "vessel": 169,
+      "berth": 4,
+      "start": 129
+    },
+    {
+      "vessel": 221,
+      "berth": 7,
+      "start": 129
+    },
+    {
+      "vessel": 238,
+      "berth": 9,
+      "start": 139
+    },
+    {
+      "vessel": 3,
+      "berth": 10,
+      "start": 207
+    },
+    {
+      "vessel": 51,
+      "berth": 11,
+      "start": 129
+    },
+    {
+      "vessel": 102,
+      "berth": 14,
+      "start": 139
+    },
+    {
+      "vessel": 120,
+      "berth": 0,
+      "start": 129
+    },
+    {
+      "vessel": 177,
+      "berth": 18,
+      "start": 171
+    },
+    {
+      "vessel": 179,
+      "berth": 9,
+      "start": 159
+    },
+    {
+      "vessel": 227,
+      "berth": 19,
+      "start": 237
+    },
+    {
+      "vessel": 8,
+      "berth": 6,
+      "start": 135
+    },
+    {
+      "vessel": 24,
+      "berth": 0,
+      "start": 171
+    },
+    {
+      "vessel": 78,
+      "berth": 10,
+      "start": 183
+    },
+    {
+      "vessel": 122,
+      "berth": 16,
+      "start": 179
+    },
+    {
+      "vessel": 126,
+      "berth": 12,
+      "start": 135
+    },
+    {
+      "vessel": 162,
+      "berth": 16,
+      "start": 139
+    },
+    {
+      "vessel": 174,
+      "berth": 19,
+      "start": 137
+    }
+  ]
+}

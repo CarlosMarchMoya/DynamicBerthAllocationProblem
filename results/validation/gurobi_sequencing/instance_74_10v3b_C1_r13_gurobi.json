@@ -1,0 +1,12 @@
+{
+  "instance_file": "/tudelft.net/staff-umbrella/RLBAP/Journal-definitivo/prueba-validacion-ampliada/instances/instance_74_10v3b_C1_r13.txt",
+  "instance_name": "instance_74_10v3b_C1_r13.txt",
+  "status": "OPTIMAL",
+  "elapsed_sec": 2.298801898956299,
+  "num_vessels": 10,
+  "waiting": 850.0,
+  "handling": 3879.0,
+  "score": 472.9,
+  "gurobi_value": "[(850.0, 3879.0), 472.9]",
+  "optimal": true
+}

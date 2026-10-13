@@ -1,0 +1,12 @@
+{
+  "instance_file": "/tudelft.net/staff-umbrella/RLBAP/Journal-definitivo/prueba-gspp/DBAP/f200x15-09.txt",
+  "instance_name": "f200x15-09.txt",
+  "status": "UNKNOWN",
+  "elapsed_sec": 1827.3607182502747,
+  "num_vessels": 200,
+  "waiting": null,
+  "handling": null,
+  "score": null,
+  "gurobi_value": "-",
+  "optimal": false
+}

@@ -1,0 +1,12 @@
+{
+  "instance_file": "/tudelft.net/staff-umbrella/RLBAP/Journal-definitivo/prueba-gspp/DBAP/f200x15-04.txt",
+  "instance_name": "f200x15-04.txt",
+  "status": "SUBOPTIMAL",
+  "elapsed_sec": 1828.0257048606873,
+  "num_vessels": 200,
+  "waiting": 19726.0,
+  "handling": 4498.0,
+  "score": 121.12,
+  "gurobi_value": "[(19726.0, 4498.0), 121.12]*",
+  "optimal": false
+}
