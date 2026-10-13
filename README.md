@@ -232,3 +232,11 @@ the objective value is `waiting_cost + handling_cost`.
   year    = {2026}
 }
 ```
+
+## References
+
+The benchmark instances in `data/benchmark` are publicly available and were introduced in:
+
+Kramer, A., Lalla-Ruiz, E., Iori, M., & Voß, S. (2019). Novel formulations and modeling
+enhancements for the dynamic berth allocation problem. *European Journal of Operational
+Research*, 278(1), 170-185.
