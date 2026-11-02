@@ -7,5 +7,6 @@ scipy==1.17.1
 matplotlib==3.10.8
 tqdm==4.67.1
 jupyter
-# only for solve_gurobi.py and solve_gurobi_gspp.py (requires a Gurobi license)
-gurobipy==13.0.1
+# only for solve_gurobi.py and solve_gurobi_gspp.py (requires a Gurobi license);
+# the Gurobi results of the paper were obtained with Gurobi 12.0.0
+gurobipy==12.0.0
