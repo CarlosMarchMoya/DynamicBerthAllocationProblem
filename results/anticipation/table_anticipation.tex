@@ -1,0 +1,50 @@
+\begin{table}[!t]
+\tbl{Effects of anticipatory decisions on the test set (a) and under arrival-time uncertainty with $C=1$ (b). Wait, Value and Known are defined in Section~\ref{subsec:anticipation}.}
+{\small
+\resizebox{\linewidth}{!}{%
+\begin{tabular}[t]{llrrrrr}
+\multicolumn{7}{l}{(a) Test set}\\
+\toprule
+ & & & \multicolumn{2}{c}{Ours} & \multicolumn{2}{c}{Without skip} \\
+\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+ & & Wait & Gap & \%B & Gap & \%B \\
+\midrule
+\multirow{3}{*}{Berths} & 5 & 5.3 & -7.2 & 88.4 & 1.9 & 20.0 \\
+ & 10 & 11.7 & -22.9 & 99.7 & -5.6 & 85.2 \\
+ & 15 & 19.8 & -33.3 & 100.0 & -8.4 & 88.7 \\
+\cmidrule(lr){1-7}
+\multirow{3}{*}{$C$} & 0.5 & 7.1 & -15.1 & 95.1 & -1.2 & 56.8 \\
+ & 1 & 10.6 & -20.5 & 95.9 & -4.0 & 64.2 \\
+ & 2 & 19.1 & -27.9 & 97.1 & -7.0 & 72.9 \\
+\cmidrule(lr){1-7}
+All &  & 12.3 & -21.1 & 96.0 & -4.1 & 64.6 \\
+\bottomrule
+\end{tabular}
+\hspace{1.5em}
+\begin{tabular}[t]{llrrr}
+\multicolumn{5}{l}{(b) Arrival-time uncertainty ($C=1$)}\\
+\toprule
+ & & & \multicolumn{2}{c}{Value} \\
+\cmidrule(lr){4-5}
+$\beta$ & Berths & Wait & Ours & Known \\
+\midrule
+\multirow{3}{*}{0} & 5 & 5.4 & 8.9 & -- \\
+ & 10 & 9.6 & 16.9 & -- \\
+ & 15 & 16.9 & 23.7 & -- \\
+\cmidrule(lr){1-5}
+\multirow{3}{*}{1} & 5 & 5.7 & 9.1 & 9.1 \\
+ & 10 & 10.3 & 16.9 & 16.8 \\
+ & 15 & 17.4 & 24.0 & 23.8 \\
+\cmidrule(lr){1-5}
+\multirow{3}{*}{3} & 5 & 6.2 & 9.1 & 9.0 \\
+ & 10 & 10.9 & 17.5 & 16.8 \\
+ & 15 & 18.7 & 25.0 & 24.4 \\
+\cmidrule(lr){1-5}
+\multirow{3}{*}{10} & 5 & 6.2 & 7.9 & 7.3 \\
+ & 10 & 12.4 & 19.2 & 17.8 \\
+ & 15 & 20.6 & 26.7 & 25.4 \\
+\bottomrule
+\end{tabular}
+}}
+\label{tab:anticipation}
+\end{table}

@@ -24,13 +24,14 @@ evaluate_all.py          evaluation of the agent and of the dispatching rules (F
 evaluate_uncertainty.py  evaluation under arrival-time uncertainty
 solve_gurobi.py          Gurobi, sequencing (big-M) formulation
 solve_gurobi_gspp.py     Gurobi, generalized set partitioning (GSPP) formulation
-paper_results.ipynb      Tables 3-6 and Figures 3-4 of the paper from results/
+paper_results.ipynb      Tables 3-9 and Figures 3-4 of the paper from results/
 experiments/
   validation/            generation of the validation set and dispatching rules on it
   uncertainty/           instances with uncertain arrivals and Table 8
   benchmark/             benchmark instances of Kramer et al. (2019) and Table 7
   convergence/           objective value of the training episodes (Figure 3)
   lv2024/                re-implementation of the DQN of Lv et al. (2024) (Table 6, Appendix B)
+  anticipation/          anticipatory decisions: policy with and without skip (Table 9)
 data/
   instances/test/        2700 test instances
   instances/validation/  102 validation instances
@@ -153,8 +154,8 @@ rewards with
 python experiments/convergence/reconstruct_objective.py
 ```
 
-Finally, `paper_results.ipynb` selects the configuration on the validation set and builds
-Tables 3-6 and Figures 3-4 from the files in `results/`:
+Finally, `paper_results.ipynb` selects the configuration on the validation set and shows
+Tables 3-9 and Figures 3-4 from the files in `results/`:
 
 ```bash
 jupyter nbconvert --to notebook --execute paper_results.ipynb
@@ -207,6 +208,20 @@ deviations in multiples of the mean time between arrivals of the instance, and t
 distributions `--arrival-noise` in {`normal`, `uniform`, `skewed`}; the runs of the paper
 use `--noise-seed` 1000 + 3 * (distribution index) + (level index).
 
+### Anticipatory decisions (Section 6.11, Table 9)
+
+```bash
+# Ours with and without the skip action on the test set
+python experiments/anticipation/anticipation.py --workers 8
+# the same on the instances with uncertain arrivals (Ours with ETAs and Known)
+python experiments/anticipation/anticipation.py --workers 8 --uncertain-dir data/instances/uncertainty \
+    --out results/anticipation/anticipation_uncertainty.csv
+python experiments/anticipation/make_anticipation_table.py
+```
+
+Without skip, the skip action is masked whenever an assignment is available, so the same
+policy always assigns as soon as possible (it is not retrained).
+
 ## Results
 
 | Paper | Files |
@@ -217,6 +232,7 @@ use `--noise-seed` 1000 + 3 * (distribution index) + (level index).
 | Table 6 | `results/test/lv2024_dqn.csv.gz` |
 | Table 7 | `results/benchmark/` |
 | Table 8 | `results/uncertainty/results_uncertainty.csv`, `results/uncertainty/results_no_uncertainty.csv`; stress test with larger deviations: `results/uncertainty/results_stress_test.csv` |
+| Table 9 | `results/anticipation/anticipation_test.csv`, `results/anticipation/anticipation_uncertainty.csv` |
 | Figure 3 | `results/training/training_curves.npz` (episode and validation rewards of the 120 runs), `results/training/objective_per_update.npz` |
 | Figure 4 | `results/test/agents/` |
 
